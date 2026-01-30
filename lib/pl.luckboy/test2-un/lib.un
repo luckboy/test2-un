@@ -1,0 +1,5 @@
+module pl_luckboy_test2_un
+    function div(x, y)
+        x / y
+    end
+end
